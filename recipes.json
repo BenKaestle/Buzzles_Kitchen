@@ -5133,8 +5133,7 @@
     {
       "id": "recipe_178300999005_shoyu_garlic_rice",
       "name": "Shoyu Garlic Rice (Rice Cooker)",
-      "from": "",
-      "image": "",
+      "image": "img_1796392161761_eic2e",
       "prep_time": 10,
       "cook_time": 30,
       "servings": 3,
@@ -5143,8 +5142,8 @@
         "Meal Prep"
       ],
       "ratings": {
-        "ben": 0,
-        "elli": 0
+        "ben": 7,
+        "elli": 7
       },
       "ingredients": [
         {
@@ -5231,7 +5230,7 @@
       ],
       "comments": [],
       "created_at": "2026-07-06T00:00:00.000Z",
-      "updated_at": "2026-07-06T00:00:00.000Z"
+      "updated_at": "2026-12-04T13:49:23.310Z"
     },
     {
       "id": "recipe_178300999006_summer_kidneybean_wrap",
